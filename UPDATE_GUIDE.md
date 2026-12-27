@@ -1,7 +1,7 @@
 # 「徒步的你」官网自动同步与版本迭代指南
 
-线上官网地址：https://xenoomooo-bot.github.io/tubudeni/  
-公开仓库：`https://github.com/xenoomooo-bot/tubudeni`
+线上官网地址：https://xiaosun-trail.github.io/tubudeni/  
+公开仓库：`https://github.com/xiaosun-trail/tubudeni`
 
 ---
 
