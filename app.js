@@ -234,7 +234,7 @@
   // Init
   renderGallery();
 
-  fetch("data/releases.json")
+  fetch(`data/releases.json?t=${Date.now()}`, { cache: "no-store" })
     .then((res) => {
       if (!res.ok) throw new Error("Failed to load releases.json");
       return res.json();
