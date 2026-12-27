@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>徒步的你 — 全国可用的轻量山野徒步助手</title>
+  <meta name="description" content="徒步的你是一款专为山野徒步打造的 iOS 应用：全国路线库与蜂窝实时地图、开拓野线自由标记打卡、全屏中文打卡相机、山野纪念卡与 3:4 多页社区分享。" />
+  <meta property="og:title" content="徒步的你 — 全国可用的轻量山野徒步助手" />
+  <meta property="og:description" content="全国路线库、开拓野线自由标记打卡、全屏中文相机、3:4 多页小红书/微信/微博分享卡片。" />
+  <meta property="og:image" content="assets/icon.png" />
+  <link rel="icon" href="assets/icon.png" type="image/png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand">
+        <img src="assets/icon.png" alt="徒步的你图标" class="brand-icon" />
+        <span>徒步的你</span>
+      </a>
+      <nav class="nav-links" aria-label="主导航">
+        <a href="#features">核心功能</a>
+        <a href="#screenshots">界面截图</a>
+        <a href="#releases">版本迭代</a>
+        <a href="#privacy">离线与隐私</a>
+      </nav>
+      <a href="#releases" class="version-pill">
+        <span class="version-dot"></span>
+        <span id="latest-version-text">v1.2.0 · 2026-12-27</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-eyebrow">iOS 原生打造 · 全国可用 · 蜂窝与离线皆稳</div>
+          <h1 class="hero-title">轻装走进山野，<br />把每一步<span>清晰留存</span></h1>
+          <p class="hero-desc">
+            「徒步的你」聚焦真实户外体验：覆盖全国经典路线与小众野线，支持蜂窝加载实时地图与无信号离线记录；边走边一键点选标记路标与打卡，结束即生成高颜值 3:4 多页社区分享卡片。
+          </p>
+          <div class="hero-actions">
+            <a href="#screenshots" class="btn btn-primary">浏览最新截图</a>
+            <a href="#releases" class="btn btn-secondary">查看版本迭代</a>
+          </div>
+          <div class="hero-meta">
+            <div class="meta-box">
+              <div class="meta-value" id="hero-version-value">v1.2.0</div>
+              <div class="meta-label">当前最新版本</div>
+            </div>
+            <div class="meta-box">
+              <div class="meta-value">全国可用</div>
+              <div class="meta-label">蜂窝/离线双模地图</div>
+            </div>
+            <div class="meta-box">
+              <div class="meta-value">3:4 多页</div>
+              <div class="meta-label">小红书/微信/微博适配</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="phone-frame phone-side phone-left" data-preview-src="assets/screens/07-keepsake-top.jpg" data-preview-caption="山野纪念卡 — 起止时间、日落、天气温度与真实地图缩略图">
+            <img src="assets/screens/07-keepsake-top.jpg" alt="山野纪念卡界面" />
+          </div>
+          <div class="phone-frame phone-main" data-preview-src="assets/screens/01-discover.jpg" data-preview-caption="发现页 — 全国城市切换、实时天气日落与开拓野线入口">
+            <img src="assets/screens/01-discover.jpg" alt="徒步的你发现页" />
+          </div>
+          <div class="phone-frame phone-side phone-right" data-preview-src="assets/screens/09-social-share.jpg" data-preview-caption="多页社区分享 — 3:4 竖版卡片一键分享至小红书、微信与微博">
+            <img src="assets/screens/09-social-share.jpg" alt="多页社区分享界面" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Features -->
+    <section id="features" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-tag">Core Capabilities</div>
+          <h2 class="section-title">为真实山野设计的 6 大核心体验</h2>
+          <p class="section-sub">克制不冗余，行前、途中、归来每一步都直奔重点，让徒步回归专注与安心。</p>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon">🗺️</div>
+            <h3>全国可用 · 蜂窝与离线地图</h3>
+            <p>支持全国 30+ 热门徒步城市、自动定位与任意山峰地名搜索。蜂窝数据与 Wi-Fi 均可实时加载底图、天气与所在省份气象预警，进山无网也能离线定位与绘轨。</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">🧭</div>
+            <h3>开拓野线 · 边走边标与打卡</h3>
+            <p>除了新建规划与小红书攻略导入，还提供专属「开拓野线」模式：走到哪标到哪、随时打卡拍照，归来一键将实测轨迹与路标保存为可复用的专属野线。</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">📍</div>
+            <h3>点选式标记 · 全程中文地名</h3>
+            <p>徒步中「标记此地」直接呈现常用类型与快捷标签按钮，一两步即可保存；全 App 位置优先展示易读的中文地名，不再让难懂的经纬度干扰判断。</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">📷</div>
+            <h3>全屏中文徒步打卡相机</h3>
+            <p>基于原生 AVFoundation 打造全屏不裁切取景框，支持点击对焦、变焦、闪光灯切换与实时地名海拔水印预览，100% 中文界面简洁顺手。</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">🎴</div>
+            <h3>纪念卡重构 · 3:4 多页社区分享</h3>
+            <p>纪念卡顶部统一呈现起止时间、日落、天气温度与里程休息数据，内嵌真实地图轨迹缩略图；支持生成 3:4 多页社区卡片，一键发小红书、微信与微博。</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">✅</div>
+            <h3>极简行前准备与途中安全护航</h3>
+            <p>行前准备收拢为底部唯一「开始徒步」主入口；内置日照余量倒计时、补水休息语音提醒、离线原路折返脱险指引与「我在哪」紧急求助页。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Screenshots Gallery -->
+    <section id="screenshots" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-tag">App Screenshots</div>
+          <h2 class="section-title">实机界面一览</h2>
+          <p class="section-sub">点击任意截图可放大查看高清细节。以下界面均采集自最新版本。</p>
+        </div>
+
+        <div class="gallery-tabs" role="tablist">
+          <button class="tab-btn active" data-category="all">全部界面 (9)</button>
+          <button class="tab-btn" data-category="discover">发现与全国天气</button>
+          <button class="tab-btn" data-category="routes">全国路线与野线</button>
+          <button class="tab-btn" data-category="hike">行前与徒步中</button>
+          <button class="tab-btn" data-category="share">纪念卡与多页分享</button>
+        </div>
+
+        <div id="screens-grid" class="screens-grid"></div>
+      </div>
+    </section>
+
+    <!-- Version Releases / Changelog -->
+    <section id="releases" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-tag">Release History</div>
+          <h2 class="section-title">版本迭代记录</h2>
+          <p class="section-sub">每一次优化都来自真实的山野反馈。后续新版本将持续同步更新在此页面。</p>
+        </div>
+
+        <div id="release-list" class="release-list"></div>
+      </div>
+    </section>
+
+    <!-- Privacy & Offline Band -->
+    <section id="privacy" class="section">
+      <div class="container">
+        <div class="principle-band">
+          <div>
+            <h2>隐私克制，本机优先</h2>
+            <p>我们相信你的山野足迹只属于你自己。所有 GPS 轨迹、沿途照片、装备清单与地图标记均安全保存在你的 iPhone 本机，未主动点击分享前不会上传任何云端服务器。</p>
+          </div>
+          <div class="principle-points">
+            <div class="principle-point">🔒 无需注册登录，打开即用</div>
+            <div class="principle-point">📡 进山无信号时 GPS 卫星定位照常工作</div>
+            <div class="principle-point">📤 支持标准 GPX 轨迹自由导入与导出</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© 2026 徒步的你 · 轻量山野徒步记录应用（iOS）</div>
+      <div>持续迭代中 · 版本更新由 <code>data/releases.json</code> 驱动</div>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="截图预览">
+    <button id="lightbox-close" class="lightbox-close" aria-label="关闭预览">×</button>
+    <div class="lightbox-inner">
+      <img id="lightbox-img" class="lightbox-img" src="" alt="放大预览" />
+      <p id="lightbox-caption" class="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
