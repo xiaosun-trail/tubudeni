@@ -3,17 +3,43 @@
     "name": "徒步的你",
     "subtitle": "轻量、离线可用的全国山野徒步助手",
     "platform": "iOS 17.0+",
-    "latestVersion": "v1.4.0",
-    "updatedAt": "2026-12-27",
+    "latestVersion": "v1.4.1",
+    "updatedAt": "2026-12-28",
     "downloadLabel": "内测体验 / TestFlight 即将开放",
     "downloadUrl": "#releases",
     "contactNote": "轨迹、照片与地图标记均仅保存在本机，未主动分享不上传云端。"
   },
   "releases": [
     {
+      "version": "v1.4.1",
+      "date": "2026-12-28",
+      "tag": "最新版本",
+      "headline": "中国大陆 GPS 坐标系纠偏、二维卡尔曼轨迹滤波与高清双层描边连线升级",
+      "summary": "彻底解决中国大陆底图下实录轨迹与定位蓝点/山路偏移 300–650 米的问题，并重构实时轨迹滤波、平滑连线与跟拍体验。",
+      "changes": [
+        {
+          "type": "修复",
+          "text": "全应用统一中国大陆 WGS-84 ↔ GCJ-02 坐标转换（ChinaCoordinateTransform）：实录轨迹、参考路线、打卡点/兴趣点、地图长按标点、地点搜索、规划选点与纪念卡快照自动与高德底图精确贴合，同时底层存储与 GPX 导入导出继续保持国际标准 WGS-84（离线 WGS-84 瓦片模式自动免偏）。"
+        },
+        {
+          "type": "优化",
+          "text": "定位连接算法升级为二维卡尔曼位置滤波（TrackLocationFilter）：结合 CoreLocation 误差半径、冷启动精度锁定与多普勒速度静止防漂移，并将采点触发间距细化至 3 米，大幅减少静止画毛球与林区锯齿折线。"
+        },
+        {
+          "type": "优化",
+          "text": "实录与纪念卡轨迹连线全面升级：引入保端点的 Chaikin 拐角平滑与白边描边双层轨迹渲染（CasedTrackPolylineRenderer），新增轨迹起点「起」徽章、实时 GPS 精度提示（GPS 强/中/弱 ±Xm）以及支持手动拖图自动暂停、点击定位一键恢复的智能跟随镜头。"
+        }
+      ],
+      "screenshots": [
+        "assets/screens/06-hike.jpg",
+        "assets/screens/07-keepsake-top.jpg",
+        "assets/screens/08-keepsake-map.jpg"
+      ]
+    },
+    {
       "version": "v1.4.0",
       "date": "2026-12-27",
-      "tag": "最新版本",
+      "tag": "历史版本",
       "headline": "设计系统规范化、全 App 交互微动效、视觉层级与多处逻辑细节精修",
       "summary": "全面梳理全应用的信息架构、交互优先级、视觉规范与微动效细节，统一图标体系与色彩权重，并修复若干实机交互逻辑瑕疵。",
       "changes": [
