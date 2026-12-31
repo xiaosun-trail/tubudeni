@@ -3,8 +3,8 @@
     {
       src: "assets/screens/01-discover.jpg",
       category: "discover",
-      title: "全国天气、日落与精选路线",
-      desc: "支持全国任意城市与定位切换，实时查看温度、能见度、日落进度条与本地气象预警。"
+      title: "全国定位、天气日落与 GPS 信号状态",
+      desc: "极简顶栏默认全国自动定位与大区城市切换，环境条集成温度、湿度、能见度、日落进度与实时 GPS 信号强弱和卫星类型。"
     },
     {
       src: "assets/screens/02-catalog.jpg",
@@ -33,14 +33,14 @@
     {
       src: "assets/screens/06-hike.jpg",
       category: "hike",
-      title: "徒步记录 · 喝水休息提醒与打卡",
-      desc: "实时轨迹记录、折返脱险指引，搭配点选式「标记此地」与全屏中文相机。"
+      title: "导航级徒步层级与右上角实时轨迹圆钮",
+      desc: "顶部优先聚焦距下一打卡点距离或野线罗盘方向，右上角圆形按钮实时展示里程并随休息即时切换为休息计时，标记打卡内嵌拍照。"
     },
     {
       src: "assets/screens/07-keepsake-top.jpg",
       category: "share",
-      title: "山野纪念卡 · 状态栏与真实地图",
-      desc: "顶部集成起止时间、日落、天气温度与里程休息栏，缩略图完整呈现真实地图与轨迹。"
+      title: "纯净山野纪念卡 · 状态栏与真实地图",
+      desc: "去除冗余底部文字与输入框，顶部集成里程爬升、起止日落与天气温度，完整呈现真实地图轨迹。"
     },
     {
       src: "assets/screens/08-keepsake-map.jpg",
@@ -163,6 +163,11 @@
                 .join("")}</div>`
             : "";
 
+        const isNewYearWish = (rel.summary || "").includes("2027年元旦");
+        const summaryHtml = isNewYearWish
+          ? `<div class="release-wish-banner"><span class="wish-badge">✨ 2027 元旦寄语</span><p class="release-wish-text">${rel.summary}</p></div>`
+          : `<p class="release-summary">${rel.summary}</p>`;
+
         return `
         <article class="release-card ${idx === 0 ? "is-latest" : ""}">
           <div class="release-top">
@@ -173,7 +178,7 @@
             <span class="release-date">发布于 ${rel.date}</span>
           </div>
           <h3 class="release-headline">${rel.headline}</h3>
-          <p class="release-summary">${rel.summary}</p>
+          ${summaryHtml}
           <ul class="change-list">${changesHtml}</ul>
           ${thumbsHtml}
         </article>`;
